@@ -1,1 +1,1 @@
-# AI-Therapist
+# Mental Health Therapist
