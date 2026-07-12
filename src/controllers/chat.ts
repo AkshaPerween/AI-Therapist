@@ -9,9 +9,13 @@ import { InngestSessionResponse, InngestEvent } from "../types/inngest";
 import { Types } from "mongoose";
 
 // Initialize Gemini API
-const genAI = new GoogleGenerativeAI(
-  process.env.GEMINI_API_KEY || "AIzaSyAEARyEy41VHm-okFBxQ-DU4xMlGt6G-aI"
-);
+const apiKey = process.env.GEMINI_API_KEY;
+
+if (!apiKey) {
+  throw new Error("GEMINI_API_KEY is not defined in the environment variables.");
+}
+
+const genAI = new GoogleGenerativeAI(apiKey);
 
 // Helper function for retry logic
 const generateContentWithRetry = async (model: any, prompt: string, maxRetries = 3) => {
