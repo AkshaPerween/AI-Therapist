@@ -3,7 +3,7 @@ import { logger } from "./logger";
 
 const MONGODB_URI =
   process.env.MONGODB_URI ||
-  "mongodb+srv://akshakhan77826_db_user:MNFWLStFr1Fq9ax5@ai-therapist-agent.gz4aapk.mongodb.net/?appName=ai-therapist-agent";
+  ("Your Key");
 
 export const connectDB = async () => {
   try {
