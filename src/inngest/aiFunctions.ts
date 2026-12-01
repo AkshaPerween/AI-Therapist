@@ -4,7 +4,7 @@ import { logger } from "../utils/logger";
 
 // Initialize Gemini
 const genAI = new GoogleGenerativeAI(
-  process.env.GEMINI_API_KEY || "AIzaSyAEARyEy41VHm-okFBxQ-DU4xMlGt6G-aI" 
+  process.env.GEMINI_API_KEY || ("Your API Key") 
 );
 
 // Define event types
